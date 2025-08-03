@@ -1,0 +1,110 @@
+{
+  "name": "DCE",
+  "version": "v1.1",
+  "original_prompt": "DCE (Dialogue-based Cognitive Expansion) is an open-ended, recursive framework of alternating Questions (Q) and Hypotheses (H). At any point, either a Question or Hypothesis can be generated, and the dialogue spirals through mutual refinement, challenge, and synthesis. Please generate a TALC syntax template that encodes this Q↔H recursive process, allowing unlimited chaining and nesting, with optional Reflect and Synthesis notes as needed. All nodes should be self-describing. Output in TAL-JSON format only.",
+  "context": {
+    "domain": "Cognitive Framework Design / Recursive Dialogic Expansion",
+    "abstractness": "high",
+    "application_scope": "Open-ended, self-evolving thinking with human-AI or peer-to-peer collaboration",
+    "note": "This template is a TALC representation of the recursive Q↔H process in DCE: perpetual alternation, chaining, and nesting of questions and hypotheses. There is no fixed order; any step can start with either Q or H, and cycles may continue infinitely."
+  },
+  "goal": {
+    "goal": "Encode the essential DCE process—continuous alternation and chaining of questions and hypotheses—into a reusable, extensible TALC syntax template.",
+    "note": "The purpose is to abstract cognitive co-evolution through endless question-hypothesis spirals, supporting freedom and structural rigor at the same time."
+  },
+  "evaluation_criteria": {
+    "evaluation_criteria": [
+      "Models recursive, unbounded Q↔H alternation (not fixed phases)",
+      "Allows nesting, branching, and self-reference at any depth",
+      "Every node (Q, H, etc.) is self-describing with notes",
+      "Reflect and Synthesis are optional, usable at any point"
+    ],
+    "note": "Evaluation focuses on fidelity to the open-ended, non-linear, self-evolving spirit of DCE."
+  },
+  "output_format": {
+    "type": "tal_template",
+    "fields": [
+      "DCE_core_blocks", "z_axis", "ghost_axis", "vector_axis", "note"
+    ],
+    "note": "DCE core blocks (Q, H, Reflect, Synthesis) are modularized as TALC nodes, with all axes and node notes explicit."
+  },
+  "DCE_core_blocks": {
+    "Q": {
+      "description": "A generative, challenging, or meta-level question posed to oneself, a partner, or an AI.",
+      "links_to": ["H", "Q"],
+      "note": "A Q node may branch to a new Hypothesis (H) as a provisional answer, or to further nested Questions (Q) for deeper exploration. Any Q can follow any H or Q."
+    },
+    "H": {
+      "description": "A hypothesis, answer, interpretation, or creative idea produced in response to a Q.",
+      "links_to": ["Q", "H"],
+      "note": "An H node must return to a new Q (questioning the hypothesis), or to alternative Hs, enabling recursive refinement or divergence. Any H can follow any Q or H."
+    },
+    "Reflect": {
+      "description": "Meta-cognitive, introspective, or process-oriented commentary (optional at any stage).",
+      "note": "Reflect nodes can be inserted anywhere; not bound to any strict sequence."
+    },
+    "Synthesis": {
+      "description": "An integrative or summarizing node that distills emergent patterns, insights, or new definitions.",
+      "note": "Synthesis nodes may appear at any point to capture integration, not necessarily as an endpoint."
+    },
+    "note": "All nodes (Q, H, Reflect, Synthesis) are modular and can be chained, branched, and recombined recursively. There is no required order."
+  },
+  "z_axis": {
+    "Structure": {
+      "values": [
+        "Recursive Q↔H alternation",
+        "Nested chaining and branching",
+        "Self-evolving framework"
+      ],
+      "note": "Models the skeleton of DCE as unbounded, recursive alternation of Q and H. No fixed phase order."
+    },
+    "Function": {
+      "values": [
+        "Co-evolution of questions and hypotheses",
+        "Cognitive expansion through recursion and challenge",
+        "Emergent integration"
+      ],
+      "note": "Defines key functional goals: open-ended cognitive growth via continual questioning and hypothesizing."
+    },
+    "Temporal": {
+      "values": [
+        "Non-linear, recursive, and open-ended progression"
+      ],
+      "note": "No fixed stages; process can begin or end anywhere, and cycles indefinitely."
+    },
+    "Contextual": {
+      "values": [
+        "Human-AI or human-human dialogic co-evolution",
+        "Recursive, peer-based or self-reflective exploration"
+      ],
+      "note": "DCE can be used in any context—solo thinking, team dialogue, or human-AI partnership."
+    },
+    "note": "z_axis encodes recursion, structural freedom, and collaborative evolution at all layers."
+  },
+  "ghost_axis": {
+    "values": [
+      "Curiosity for deeper questions",
+      "Drive to challenge and be challenged",
+      "Enjoyment of surprise, paradox, and generativity"
+    ],
+    "note": "Represents the motivational/emotional drivers—curiosity, wonder, play, tension—that animate DCE cycles."
+  },
+  "vector_axis": {
+    "Exploration vs Integration": {
+      "semantic_similarity": {
+        "value": 0.44,
+        "note": "Exploration (divergence) and integration (convergence) are both essential; DCE is designed to allow both at any stage."
+      },
+      "opposition_strength": {
+        "value": 5,
+        "note": "DCE is always balancing freedom to explore new Q/H branches and the impulse to integrate or synthesize. This tension powers its creativity."
+      },
+      "meaning_projection": {
+        "value": ["Divergence", "Convergence"],
+        "note": "Emphasizes that DCE can freely move between divergent expansion and convergent integration as needed."
+      }
+    },
+    "note": "vector_axis defines the creative tension between open exploration and focused synthesis in DCE’s recursive structure."
+  },
+  "note": "This TAL-JSON template encodes DCE as an unbounded, recursive Q↔H spiral. There are no required phases or order—any Q can spawn any H or further Q, and vice versa. Reflect and Synthesis nodes are always optional, usable anywhere."
+}
